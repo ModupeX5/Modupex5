@@ -27,7 +27,6 @@ When I'm not working with data, I enjoy gym sections, making new dresses, etc. I
 
 - **Project A:** [Analyzing a sales dataset performing data cleaning, descriptive statistical analysis,using excel. 
 - **Project B:** trend identification, and building an interactive dashboard using Tableau.]
-- **Content Creation:** 
 
 ## 🌱 Currently Learning 
 
@@ -49,8 +48,7 @@ When I'm not working with data, I enjoy gym sections, making new dresses, etc. I
 #### Programming & Automation
 <p>
   <img src="https://img.shields.io/badge/Python-Intermediate-3776AB?style=flat&logo=python&logoColor=white" alt="Python Skill Badge">
-  <img src="https://img.shields.io/badge/R-Beginner-276DC3?style=flat&logo=r&logoColor=white"  Badge">
-</p>
+ 
 
 #### Business Intelligence & Analytics
 <p>
